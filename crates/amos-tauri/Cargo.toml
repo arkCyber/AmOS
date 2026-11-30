@@ -110,7 +110,7 @@ dirs = "5.0"
 # persistable RFC 6265 jar (cookie_store) — the browser's cookie management.
 # Transfers run on `spawn_blocking`, never on the async reactor.
 ureq = { version = "2", features = ["cookies"] }
-cookie_store = "0.21"
+cookie_store = "0.22"
 tracing.workspace = true
 
 # macOS/iOS AirPlay integration via AVFoundation
