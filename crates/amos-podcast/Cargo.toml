@@ -26,7 +26,7 @@ tokio.workspace = true
 # hand-rolled splitter is exactly where a malformed feed becomes a silent
 # misparse. Already in the lock file (via the Tauri toolchain), so this adds no
 # new crate to download.
-quick-xml = "0.41"
+quick-xml = "0.43"
 
 # Feed timestamps are RFC 2822 (RSS) or RFC 3339 (Atom). Already used by
 # amos-mdm / amos-tauri, so this is an accepted workspace dependency; a hand-rolled
