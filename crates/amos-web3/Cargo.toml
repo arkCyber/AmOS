@@ -11,7 +11,7 @@ name = "amos_web3"
 path = "src/lib.rs"
 
 [dependencies]
-k256 = { version = "0.13", default-features = false, features = ["ecdsa", "std", "precomputed-tables"] }
+k256 = { version = "0.14", default-features = false, features = ["ecdsa", "std", "precomputed-tables"] }
 sha3 = "0.10"
 serde_json = "1"
 thiserror = "1"
